@@ -1,6 +1,6 @@
 # Ayaz Ali
 
-CS student from Skardu, Gilgit-Baltistan. I'm learning ML and DL with the goal of working in AI research or industry h. 
+CS student from Skardu, Gilgit-Baltistan. I'm learning ML and DL with the goal of working in AI research or industry . 
 
 ---
 
