@@ -1,16 +1,40 @@
-## Hi there 👋
+# Ayaz Ali
 
-<!--
-**ayaz-ali-36/ayaz-ali-36** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS student from Skardu, Gilgit-Baltistan. I'm learning ML and DL with the goal of working in AI research or industry h. 
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm learning right now
+
+- Classical ML: Linear Regression, Logistic Regression, Decision Trees, Random Forest
+- Model evaluation, pipelines, and real datasets 
+- Next: Deep Learning
+
+---
+
+## Stack
+
+- Python, HTML, CSS
+- scikit-learn, NumPy, pandas, Matplotlib
+- VS Code, Google Colab,Claude Git
+
+---
+
+## Projects
+
+- **GB-FloodGuard** — flood prediction tool built for Gilgit-Baltistan (Python)
+- **AI Identification System** — ML-based classification project (Jupyter Notebook)
+
+---
+
+## What I'm working toward
+
+- Finish ML/DL curriculum
+- Build a bioinformatics project
+- Contribute to open source or publish something
+- Get a job doing ML
+
+---
+
+📍 Gilgt, Pakistan
+
